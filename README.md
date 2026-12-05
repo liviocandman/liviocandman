@@ -14,7 +14,7 @@ Construo produtos web, APIs resilientes e automações com IA aplicada — do ba
 
 Parte relevante da minha engenharia recente está em repositórios privados comerciais:
 
-- **SegHub (Insurtech · CRM Multi-Workspace):** arquitetura full-stack em **Laravel 13 + React 19/Inertia**, autenticação com **Passkeys/Passport**, assistente de IA integrado via **MCP (`laravel/mcp`)** e CI com Pest, Larastan e Vitest.
+- **AOTUS (Insurtech · CRM Multi-Workspace):** arquitetura full-stack em **Laravel 13 + React 19/Inertia**, autenticação com **Passkeys/Passport**, assistente de IA integrado via WhatsApp e CI com Pest, Larastan e Vitest.
 - **Motor de Automação de Cotações (Insurtech):** processamento assíncrono de fluxos críticos com idempotência e auditoria em **Fastify 5, BullMQ, PostgreSQL e Redis**, coberto por testes unitários, *smoke* e E2E.
 - **[CATY FIT](https://catyfit.com) (Cliente em Produção):** e-commerce *headless* em **Next.js 16 + Sanity CMS** (+280 produtos, automação com Playwright).
 
