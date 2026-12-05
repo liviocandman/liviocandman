@@ -6,7 +6,7 @@ Construo produtos web, APIs resilientes e automações com IA aplicada — do ba
 
 | Projeto | Problema & Decisão Arquitetural | Stack & Qualidade |
 | :--- | :--- | :--- |
-| **[Caderno](https://github.com/liviocandman/rss-feed-reader)** | Arquivo RSS *self-hosted* em perímetro local, coleta resiliente e UI empacotada no JAR. | Java 25, Spring Boot 4, PostgreSQL, Flyway, **ArchUnit**, **Playwright**, Docker |
+| **[Caderno](https://github.com/liviocandman/rss-feed-reader)** | Leitor RSS *self-hosted* em perímetro local, coleta resiliente e UI empacotada no JAR. | Java 25, Spring Boot 4, PostgreSQL, Flyway, **ArchUnit**, **Playwright**, Docker |
 | **[Scribo](https://github.com/liviocandman/scribo-whiteboard)** · [Live](https://scribowhiteboard.netlify.app) | Quadro colaborativo multiusuário em tempo real. | TypeScript, React 19, Canvas 2D, Express 5, Socket.IO, **Redis Pub/Sub**, 100 testes Vitest |
 | **[Explore Space](https://github.com/liviocandman/explore-space)** · [Live](https://sse3d.vercel.app) | Simulador orbital 3D com efemérides SPICE/NASA e assistente astronômico com LLM. | Next.js 16, Three.js/R3F, **Python/FastAPI**, PostgreSQL, Upstash Redis, **Gemini 2.5 Flash** |
 
