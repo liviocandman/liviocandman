@@ -1,26 +1,34 @@
-## Lívio Candman — Full Stack & Backend Product Engineer
+# Lívio Candman
 
-Construo produtos web, APIs resilientes e automações com IA aplicada — do banco relacional e filas assíncronas à interface em produção. Atualmente aprofundando arquitetura de sistemas agênticos.
+**Full Stack Developer** · Recife, Brasil
 
-### Sistemas Públicos em Destaque
+Sou desenvolvedor full stack com experiência na construção de produtos digitais para negócios reais e projetos independentes. Gosto de entender como as pessoas trabalham, investigar problemas complexos e construir soluções que possam evoluir com as necessidades de quem as utiliza. Atualmente explorando novas formas de construir software com inteligência artificial.
 
-| Projeto | Problema & Decisão Arquitetural | Stack & Qualidade |
-| :--- | :--- | :--- |
-| **[Caderno](https://github.com/liviocandman/rss-feed-reader)** | Leitor RSS *self-hosted* em perímetro local, coleta resiliente e UI empacotada no JAR. | Java 25, Spring Boot 4, PostgreSQL, Flyway, **ArchUnit**, **Playwright**, Docker |
-| **[Scribo](https://github.com/liviocandman/scribo-whiteboard)** · [Live](https://scribowhiteboard.netlify.app) | Quadro colaborativo multiusuário em tempo real. | TypeScript, React 19, Canvas 2D, Express 5, Socket.IO, **Redis Pub/Sub**, 100 testes Vitest |
-| **[Explore Space](https://github.com/liviocandman/explore-space)** · [Live](https://sse3d.vercel.app) | Simulador orbital 3D com efemérides SPICE/NASA e assistente astronômico com LLM. | Next.js 16, Three.js/R3F, **Python/FastAPI**, PostgreSQL, Upstash Redis, **Gemini 2.5 Flash** |
+[Portfólio](https://liviocandman.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/liviocandman/) · [E-mail](mailto:liviocandman@gmail.com)
 
-### Produtos em Produção & Sistemas Privados (Insurtech e Varejo)
+## Projetos em destaque
 
-Parte relevante da minha engenharia recente está em repositórios privados comerciais:
+### [Explore Space](https://github.com/liviocandman/explore-space) · Simulação orbital
 
-- **AOTUS (Insurtech · CRM Multi-Workspace):** arquitetura full-stack em **Laravel 13 + React 19/Inertia**, autenticação com **Passkeys/Passport**, assistente de IA integrado via WhatsApp e CI com Pest, Larastan e Vitest.
-- **Motor de Automação de Cotações (Insurtech):** processamento assíncrono de fluxos críticos com idempotência e auditoria em **Fastify 5, BullMQ, PostgreSQL e Redis**, coberto por testes unitários, *smoke* e E2E.
-- **[CATY FIT](https://catyfit.com) (Cliente em Produção):** e-commerce *headless* em **Next.js 16 + Sanity CMS** (+280 produtos, automação com Playwright).
+Simulador 3D do Sistema Solar que permite explorar planetas e luas, acompanhar suas órbitas e avançar ou voltar no tempo. O Astrônomo Virtual responde a perguntas sobre o corpo celeste selecionado e a data da simulação.
 
-### Stack por Responsabilidade
+### [Caderno](https://github.com/liviocandman/rss-feed-reader) · Leitor de notícias
 
-- **Aplicação & APIs:** TypeScript, Node.js (Fastify/Express), React 19 / Next.js, Astro, Python (FastAPI/Django), Java 25 (Spring Boot 4), PHP 8.3 (Laravel 13)
-- **Dados, Mensageria & Tempo Real:** PostgreSQL (RLS, Triggers, Flyway), Redis (Pub/Sub, cache, filas BullMQ), WebSockets (Socket.IO)
-- **IA Aplicada & Integrações:** Google Gemini API, Model Context Protocol (MCP), engenharia de contexto para agentes
-- **Qualidade & Entrega:** Playwright (E2E), Vitest, JUnit, ArchUnit, Pest/Larastan, Docker, GitHub Actions
+Leitor de RSS e Atom que reúne publicações de diferentes fontes em um só lugar. Você pode acompanhar novidades, salvar artigos e pesquisar no seu acervo pessoal.
+
+### [Scribo](https://github.com/liviocandman/scribo-whiteboard) · Quadro colaborativo
+
+Quadro branco online para desenhar, esboçar ideias e criar diagramas em equipe. Cada participante pode acompanhar os traços e os cursores dos demais em tempo real.
+
+## Projetos com clientes
+
+**[CATY FIT](https://catyfit.com/) · Em produção**  
+A equipe queria atualizar a vitrine por conta própria e continuar atendendo pelo WhatsApp. Entreguei um catálogo editável e um carrinho que preserva as escolhas da cliente entre visitas.
+
+**Aotus CRM · sistema privado para corretoras de seguros**  
+Sistema de gestão que centraliza o relacionamento com clientes, o acompanhamento de oportunidades, cotações, apólices e renovações. Conta com um assistente de IA para consultar informações e auxiliar nas atividades comerciais, respeitando as permissões de cada usuário.
+
+## Como trabalho com IA
+
+Uso agentes de programação para explorar soluções e implementar mudanças em etapas. Defino o comportamento esperado, reviso as alterações e verifico os casos em que a solução pode falhar.
+
