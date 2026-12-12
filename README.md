@@ -8,17 +8,11 @@ Sou desenvolvedor full stack com experiência na construção de produtos digita
 
 ## Projetos em destaque
 
-### [Explore Space](https://github.com/liviocandman/explore-space) · Simulação orbital
+[Explore Space](https://github.com/liviocandman/explore-space) · Simulador 3D do Sistema Solar com efemérides SPICE/NASA e assistente astronômico com LLM.
 
-Simulador 3D do Sistema Solar que permite explorar planetas e luas, acompanhar suas órbitas e avançar ou voltar no tempo. O Astrônomo Virtual responde a perguntas sobre o corpo celeste selecionado e a data da simulação.
+[Leitor de feeds RSS](https://github.com/liviocandman/rss-feed-reader) · Leitor RSS e Atom self-hosted que reúne publicações de diferentes fontes em um só lugar.
 
-### [Caderno](https://github.com/liviocandman/rss-feed-reader) · Leitor de notícias
-
-Leitor de RSS e Atom que reúne publicações de diferentes fontes em um só lugar. Você pode acompanhar novidades, salvar artigos e pesquisar no seu acervo pessoal.
-
-### [Scribo](https://github.com/liviocandman/scribo-whiteboard) · Quadro colaborativo
-
-Quadro branco online para desenhar, esboçar ideias e criar diagramas em equipe. Cada participante pode acompanhar os traços e os cursores dos demais em tempo real.
+[Whiteboard colaborativo](https://github.com/liviocandman/scribo-whiteboard) · Quadro branco colaborativo multiusuário em tempo real.
 
 ## Projetos com clientes
 
