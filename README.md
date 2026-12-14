@@ -21,8 +21,3 @@ A equipe queria atualizar a vitrine por conta própria e continuar atendendo pel
 
 **Aotus CRM · sistema privado para corretoras de seguros**  
 Sistema de gestão que centraliza o relacionamento com clientes, o acompanhamento de oportunidades, cotações, apólices e renovações. Conta com um assistente de IA para consultar informações e auxiliar nas atividades comerciais, respeitando as permissões de cada usuário.
-
-## Como trabalho com IA
-
-Uso agentes de programação para explorar soluções e implementar mudanças em etapas. Defino o comportamento esperado, reviso as alterações e verifico os casos em que a solução pode falhar.
-
