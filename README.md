@@ -1,22 +1,16 @@
 # Lívio Candman
 
-**Full Stack Developer** · Recife, Brasil
+### Projetos em destaque
 
-Sou desenvolvedor full stack com experiência na construção de produtos digitais para negócios reais e projetos independentes. Gosto de entender como as pessoas trabalham, investigar problemas complexos e construir soluções que possam evoluir com as necessidades de quem as utiliza. Atualmente explorando novas formas de construir software com inteligência artificial.
+<a href="https://github.com/liviocandman/explore-space" style="color: inherit; text-decoration: none;"><strong>Explore Space</strong></a> · Simulador 3D do Sistema Solar com efemérides SPICE/NASA e assistente astronômico com LLM.
 
-[Portfólio](https://liviocandman.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/liviocandman/) · [E-mail](mailto:liviocandman@gmail.com)
+<a href="https://github.com/liviocandman/rss-feed-reader" style="color: inherit; text-decoration: none;"><strong>Leitor de feeds RSS</strong></a> · Leitor RSS e Atom self-hosted que reúne publicações de diferentes fontes em um só lugar.
 
-## Projetos em destaque
+<a href="https://github.com/liviocandman/scribo-whiteboard" style="color: inherit; text-decoration: none;"><strong>Whiteboard colaborativo</strong></a> · Quadro branco colaborativo multiusuário em tempo real.
 
-[Explore Space](https://github.com/liviocandman/explore-space) · Simulador 3D do Sistema Solar com efemérides SPICE/NASA e assistente astronômico com LLM.
+### Projetos com clientes
 
-[Leitor de feeds RSS](https://github.com/liviocandman/rss-feed-reader) · Leitor RSS e Atom self-hosted que reúne publicações de diferentes fontes em um só lugar.
-
-[Whiteboard colaborativo](https://github.com/liviocandman/scribo-whiteboard) · Quadro branco colaborativo multiusuário em tempo real.
-
-## Projetos com clientes
-
-**[CATY FIT](https://catyfit.com/) · Em produção**  
+**<a href="https://catyfit.com/" style="color: inherit; text-decoration: none;">CATY FIT</a> · Em produção**  
 A equipe queria atualizar a vitrine por conta própria e continuar atendendo pelo WhatsApp. Entreguei um catálogo editável e um carrinho que preserva as escolhas da cliente entre visitas.
 
 **Aotus CRM · sistema privado para corretoras de seguros**  
